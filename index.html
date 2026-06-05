@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>STOPWATCH</h2>
+
+    <div class="time">
+        <div class="box">
+            <span id="minutes">00</span>
+            <small>MIN</small>
+        </div>
+
+        <span class="colon">:</span>
+
+        <div class="box">
+            <span id="seconds">00</span>
+            <small>SEC</small>
+        </div>
+
+        <span class="colon">.</span>
+
+        <div class="box ms-box">
+            <span id="milliseconds">00</span>
+            <small>MS</small>
+        </div>
+    </div>
+
+    <div class="buttons">
+        <button id="start">START</button>
+        <button id="stop">STOP</button>
+        <button id="reset">RESET</button>
+        <button id="lap">LAP</button>
+    </div>
+
+    <div class="laps">
+        <ul id="lapList">
+            <li>No laps recorded yet</li>
+        </ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

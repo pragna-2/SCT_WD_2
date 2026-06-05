@@ -1,0 +1,132 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    radial-gradient(circle at left,#3b0d2b,transparent 35%),
+    radial-gradient(circle at right,#0f1b6e,transparent 35%),
+    #050816;
+}
+
+.container{
+    width:350px;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    text-align:center;
+    border:1px solid rgba(255,255,255,0.08);
+    box-shadow:0 0 25px rgba(0,255,255,0.08);
+}
+
+h2{
+    color:white;
+    margin-bottom:30px;
+    letter-spacing:2px;
+}
+
+.time{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.box{
+    width:65px;
+    height:80px;
+    background:#080b18;
+    border-radius:12px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.box span{
+    font-size:35px;
+    color:white;
+}
+
+.ms-box span{
+    color:#ff4fa0;
+}
+
+.box small{
+    color:#888;
+    margin-top:5px;
+    font-size:10px;
+}
+
+.colon{
+    color:white;
+    font-size:35px;
+    margin-top:-10px;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin-bottom:20px;
+}
+
+button{
+    padding:12px;
+    border-radius:12px;
+    background:transparent;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+#start{
+    border:2px solid #00ffd5;
+    color:#00ffd5;
+}
+
+#stop{
+    border:2px solid #ff4f8b;
+    color:#ff4f8b;
+}
+
+#reset{
+    border:2px solid #4457ff;
+    color:#4457ff;
+}
+
+#lap{
+    border:2px solid #888;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.laps{
+    background:#0a1020;
+    border-radius:12px;
+    max-height:140px;
+    overflow-y:auto;
+    padding:15px;
+}
+
+.laps ul{
+    list-style:none;
+}
+
+.laps li{
+    color:#ccc;
+    padding:6px 0;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
